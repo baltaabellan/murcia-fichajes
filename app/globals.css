@@ -1,0 +1,31 @@
+:root {
+  --color-bg: #0c1421;
+  --color-bg-secondary: #161f30;
+  --color-bg-tertiary: #1f2937;
+  --color-text: #e8ecf1;
+  --color-text-secondary: #8b95a5;
+  --color-danger: #e84855;
+  --color-success: #4ade80;
+  --color-border: rgba(255, 255, 255, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, var(--color-bg) 0%, #1a2332 100%);
+  color: var(--color-text);
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
